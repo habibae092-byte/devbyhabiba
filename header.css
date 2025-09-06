@@ -1,0 +1,23 @@
+.main-header {
+  background-color: #f8f9fa; /* لون فاتح شيك */
+  padding: 15px 30px;
+  border-bottom: 2px solid #ddd;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* مسافة بين الأيقونة والعنوان */
+}
+
+.header-left i {
+  font-size: 24px;
+  color: #ff9800; /* لون الأيقونة */
+}
+
+.header-left h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+}

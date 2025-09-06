@@ -1,0 +1,112 @@
+/* You can add global styles to this file, and also import other style files */
+/* styles.css */
+
+/* Header Styling */
+
+/* Header Styling */
+.main-header {
+  background: linear-gradient(135deg, #cb4611, #fcd525);
+  color: white;
+  padding: 40px 30px;
+  text-align: left;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-bottom: 4px solid #fff;
+}
+
+.main-header h1 {
+  font-size: 36px;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 1px;
+}
+
+/* Navigation */
+nav {
+  background-color: #ffffff;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+nav a {
+  color: #2575fc;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Section Container */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* About Me - أصغر شوية */
+#about {
+  background-color: white;
+  padding: 20px 25px; /* أقل من 30 */
+  margin: 40px auto;
+  border-radius: 12px;
+  max-width: 600px; /* أقل من 800 */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
+  border-left: 6px solid #cb6b11;
+  transition: transform 0.3s ease;
+}
+
+#about:hover {
+  transform: translateY(-5px);
+}
+
+#about h2 {
+  color: #cb6b11;
+  font-size: 24px; /* أقل من 28 */
+  margin-bottom: 15px;
+}
+
+#about p {
+  font-size: 15px; /* أقل من 17 */
+  color: #444;
+  line-height: 1.8;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+.contact-wrapper {
+  text-align: center;
+  padding: 30px;
+}
+
+.contact-wrapper h2 {
+  color: #cb6b11;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.contact-info {
+  font-size: 18px;
+  color: #333;
+  line-height: 2;
+}
+
+.contact-info i {
+  color: #cb6b11;
+  margin-right: 10px;
+  font-size: 20px;
+}
+
+.contact-info a {
+  color: #2575fc;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
